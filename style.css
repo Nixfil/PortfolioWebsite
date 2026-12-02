@@ -104,7 +104,7 @@ nav a:hover {
     display: flex;
     align-items: center;
 
-        padding: 150px 5%;
+        padding: 0px 5%;
 }
 
 .hero-content {
@@ -471,27 +471,21 @@ h2 {
 
 .experience-image {
     position: sticky;
-
-    top: 100px;
-
-    width: 100%;
-
+    top: 20px;
+    align-self: start;
+    margin-top: -265px;
     display: flex;
-
-    justify-content: center;
-
-    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
 }
 
-.experience-image img {
-    width: 144%;
-
-    max-width: none;
-
-    height: auto;
-
-    display: block;
-}
+    .experience-image img {
+        max-height: 400x;
+        max-width: 100%;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+    }
 
 
 /* -------------------------
